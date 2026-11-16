@@ -1,0 +1,75 @@
+{
+  "books": [
+    {
+      "id": "2",
+      "name": "C Language",
+      "author": "Suresh Gupta",
+      "status": "Available",
+      "chapter": [
+        "Basic C",
+        "Loop",
+        "Function"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Web Development",
+      "author": "Amar",
+      "status": "Available",
+      "chapter": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "",
+      "author": "Ashish",
+      "subject": "Math",
+      "chapter": " Variable",
+      "status": "Available",
+      "id": "3yNJ87hbXKY"
+    },
+    {
+      "name": "",
+      "author": "",
+      "subject": "",
+      "chapter": " ",
+      "status": "Available",
+      "id": "IJepV2-dQmI"
+    },
+    {
+      "name": "C++",
+      "author": "SriOm",
+      "subject": "C",
+      "chapter": " Coading",
+      "status": "Available",
+      "id": "vYgZhlQZh10"
+    },
+    {
+      "name": "Madhu",
+      "author": "Ram ji",
+      "subject": "Love",
+      "chapter": " 2",
+      "status": "Available",
+      "id": "XVvoo-xca2c"
+    },
+    {
+      "name": "Lenovo",
+      "author": "Amar",
+      "subject": "High",
+      "chapter": " Speed",
+      "status": "Available",
+      "id": "fPySiipXQec"
+    },
+    {
+      "name": "www",
+      "author": "Uttam",
+      "subject": "Hindi",
+      "chapter": " six",
+      "status": "Available",
+      "id": "LVLFTR1AKTQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

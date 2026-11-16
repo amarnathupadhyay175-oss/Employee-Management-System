@@ -1,0 +1,34 @@
+ 
+{
+  "books": [
+    {
+      "id": 1,
+      "name": "Data Structure",
+      "author": "Deependra",
+      "status": "Available",
+      "chapter": ["FIFO", "LIFO", "Array"]
+      
+    },
+    {
+      "id": 2,
+      "name": "C Language",
+      "author": "Suresh Gupta",
+      "status": "Available",
+      "chapter": ["Basic C", "Loop", "Function"]
+    },
+    {
+      "id": 3,
+      "name": "Web Development",
+      "author": "Amar",
+      "status": "Available",
+      "chapter": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "id": 4,
+      "name": "Math",
+      "author": "Ram Ji",
+      "status": "Available",
+      "chapter": ["Division", "Subtraction", "Multiplication"]
+    }
+  ]
+}
