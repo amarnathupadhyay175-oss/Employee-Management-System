@@ -1,12 +1,25 @@
+// import Home from "./Project/Home"
 
-import LibraryManagement from "./LibraryMaanagement";
+import Foodlist from "./Component/Foodlist"
 
-function App() {
-  return (
+// function App(){
+//   return(
+//     <div>
+//       <h1>
+//         Employee Managemenet😍😍
+//       </h1> 
+//       <Home/>
+        
+//     </div>
+//   )
+// }
+// export default App
+  
+function App(){
+  return(
     <div>
-      <LibraryManagement />
+      <Foodlist/>
     </div>
-  );
+  )
 }
-
-export default App;
+export default App

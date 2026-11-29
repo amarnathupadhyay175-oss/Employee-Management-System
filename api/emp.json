@@ -1,0 +1,85 @@
+{
+  "employees": [
+    {
+      "name": "Amarnath",
+      "Company": "Microsoft",
+      "Role": "Full Stack Developer",
+      "id": "11",
+      "Experience": "2 yeras",
+      " Status": "Active"
+    },
+    {
+      "name": "Rahul",
+      "Company": "Wipro",
+      "Role": " Developer",
+      "id": "110",
+      "Experience": "Experience",
+      "Status": "Active"
+    },
+    {
+      "name": "Sanjana",
+      "Company": "HclTech",
+      "Role": "Fronted Developer",
+      "id": "12",
+      "Experience": "Fresher",
+      " Status": "Active"
+    },
+    {
+      "name": "Ram ji",
+      "Company": "X space",
+      "Role": "Backend Developer",
+      "id": "16",
+      "Experience": "10 yers Exp",
+      "Status": "Active"
+    },
+    {
+      "name": "Harshita",
+      "Company": "Tcs",
+      "Role": "Full Stack Developer",
+      "id": "1",
+      "Experience": "Fresher",
+      " Status": "Active"
+    },
+    {
+      "name": "Raj Samani",
+      "Company": "Nvidea",
+      "Role": "Tester",
+      "Experience": "10 yers+",
+      "Status": "Active",
+      "id": "cbXJciBVm0E"
+    },
+    {
+      "name": "Smriti Gupta",
+      "Company": "Jabalpur",
+      "Role": "Manager",
+      "Experience": "3 yers",
+      "Status": "Active",
+      "id": "L6UXenhaQn0"
+    },
+    {
+      "name": "Madhu ",
+      "Company": "Kbitm",
+      "Role": "Guide Team",
+      "Experience": "  Fresher",
+      "Status": "Active",
+      "id": "_4M6-9fK6y8"
+    },
+    {
+      "name": "Nikhil",
+      "Company": "NEET",
+      "Role": "Tester",
+      "Experience": "0",
+      "Status": "Active",
+      "id": "_ew3gIATT9s"
+    },
+    {
+      "name": "other",
+      "Company": "Microsoft",
+      "Role": "Full Stack Developer",
+      "Experience": "  Fresher",
+      "Status": "Active",
+      "id": "3sCLIbq0UPM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

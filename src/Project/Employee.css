@@ -1,0 +1,781 @@
+
+/* =====================================
+   1. GLOBAL RESET & LAYOUT
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: #f5f7fb;
+  color: #263247;
+  overflow-x: hidden;
+}
+
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.main-content {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 35px 45px;
+}
+
+/* Remove Vite default root restriction */
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+/* =====================================
+   2. NAVBAR
+===================================== */
+
+.main-navbar {
+  width: 100%;
+  min-height: 82px;
+  padding: 18px 45px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #111f46;
+  color: #ffffff;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.12);
+}
+
+.brand-name {
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-link {
+  color: #dbeafe;
+  text-decoration: none;
+  padding: 12px 17px;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.add-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #3975f6;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 13px 21px;
+  border-radius: 9px;
+  font-weight: 650;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 12px rgba(57, 117, 246, 0.22);
+}
+
+.add-nav-btn:hover {
+  background: #245fe0;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   3. EMPLOYEE PAGE
+===================================== */
+
+.employee-page {
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+.page-heading {
+  margin-bottom: 28px;
+}
+
+.page-heading h2 {
+  color: #142447;
+  font-size: 30px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+  margin-bottom: 9px;
+}
+
+.page-heading p {
+  color: #77849a;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   4. SEARCH & FILTER SECTION
+===================================== */
+
+.filter-section {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+  background: #ffffff;
+  padding: 22px;
+  border: 1px solid #edf0f5;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(20, 36, 71, 0.045);
+}
+
+.filter-section input,
+.filter-section select {
+  flex: 1 1 190px;
+  min-width: 160px;
+  height: 52px;
+  padding: 0 16px;
+  border: 1px solid #e0e6ef;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #34435b;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.filter-section input::placeholder {
+  color: #9aa5b5;
+}
+
+.filter-section input:focus,
+.filter-section select:focus {
+  border-color: #3975f6;
+  box-shadow: 0 0 0 4px rgba(57, 117, 246, 0.10);
+}
+
+/* =====================================
+   5. EMPLOYEE TABLE
+===================================== */
+
+.employee-table {
+  width: 100%;
+  background: #ffffff;
+  padding: 20px;
+  border: 1px solid #edf0f5;
+  border-radius: 15px;
+  overflow-x: auto;
+  box-shadow: 0 5px 20px rgba(20, 36, 71, 0.045);
+}
+
+.employee-table table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.employee-table th {
+  background: #f0f4fc;
+  color: #42516b;
+  padding: 18px 16px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  white-space: nowrap;
+}
+
+.employee-table th:first-child {
+  border-radius: 9px 0 0 9px;
+}
+
+.employee-table th:last-child {
+  border-radius: 0 9px 9px 0;
+}
+
+.employee-table td {
+  padding: 19px 16px;
+  color: #526078;
+  font-size: 15px;
+  border-bottom: 1px solid #edf0f5;
+  vertical-align: middle;
+}
+
+.employee-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.employee-table tbody tr:hover td {
+  background: #f8faff;
+}
+
+.employee-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =====================================
+   6. STATUS BADGES
+===================================== */
+
+.active-badge,
+.inactive-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 68px;
+  padding: 8px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.active-badge {
+  background: #dcfce9;
+  color: #138044;
+}
+
+.inactive-badge {
+  background: #fee8e8;
+  color: #c43131;
+}
+
+/* =====================================
+   7. ACTION BUTTONS
+===================================== */
+
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+}
+
+.edit-btn,
+.action-buttons .btn-danger {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.edit-btn {
+  background: #e5efff;
+  color: #2462d7;
+}
+
+.edit-btn:hover {
+  background: #cfe0ff;
+  color: #174bb5;
+  transform: translateY(-1px);
+}
+
+.action-buttons .btn-danger {
+  background: #ffebeb;
+  color: #dc3737;
+}
+
+.action-buttons .btn-danger:hover {
+  background: #ffd5d5;
+  color: #b91c1c;
+  transform: translateY(-1px);
+}
+
+.empty-message {
+  text-align: center;
+  padding: 40px 20px;
+  color: #8995a8;
+  font-size: 15px;
+}
+
+.employee-count {
+  margin-top: 20px;
+  color: #77849a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* =====================================
+   8. ADD & UPDATE FORM
+===================================== */
+
+.form-page {
+  width: 100%;
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 35px 15px;
+}
+
+.employee-form {
+  width: 100%;
+  max-width: 620px;
+  background: #ffffff;
+  padding: 38px;
+  border: 1px solid #edf0f5;
+  border-radius: 17px;
+  box-shadow: 0 8px 30px rgba(20, 36, 71, 0.07);
+}
+
+.employee-form h2 {
+  color: #142447;
+  font-size: 26px;
+  font-weight: 750;
+  margin-bottom: 28px;
+}
+
+.employee-form input,
+.employee-form select {
+  width: 100%;
+  height: 52px;
+  padding: 0 15px;
+  margin-bottom: 19px;
+  border: 1px solid #e0e6ef;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #34435b;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.employee-form input:focus,
+.employee-form select:focus {
+  border-color: #3975f6;
+  box-shadow: 0 0 0 4px rgba(57, 117, 246, 0.10);
+}
+
+.submit-btn {
+  width: 100%;
+  min-height: 52px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 9px;
+  background: #3975f6;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.submit-btn:hover {
+  background: #245fe0;
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   9. DASHBOARD
+===================================== */
+
+.dashboard {
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+.dashboard h2 {
+  color: #142447;
+  font-size: 30px;
+  font-weight: 750;
+  margin-bottom: 28px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.card-box {
+  position: relative;
+  background: #ffffff;
+  padding: 28px;
+  border: 1px solid #edf0f5;
+  border-left: 5px solid #3975f6;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(20, 36, 71, 0.05);
+  transition: all 0.25s ease;
+}
+
+.card-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(20, 36, 71, 0.09);
+}
+
+.card-box h5 {
+  color: #7b879b;
+  font-size: 14px;
+  font-weight: 650;
+  margin-bottom: 15px;
+}
+
+.card-box h2 {
+  color: #142447;
+  font-size: 34px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.card-box.active {
+  border-left-color: #16a36a;
+}
+
+.card-box.inactive {
+  border-left-color: #e34b4b;
+}
+
+.card-box.department {
+  border-left-color: #9254db;
+}
+
+/* =====================================
+   10. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1100px) {
+  .main-content {
+    padding: 30px 25px;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .main-navbar {
+    padding: 18px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .brand-name {
+    font-size: 22px;
+  }
+
+  .nav-links {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .nav-link {
+    padding: 10px 12px;
+  }
+
+  .add-nav-btn {
+    padding: 11px 14px;
+  }
+
+  .main-content {
+    padding: 25px 15px;
+  }
+
+  .page-heading h2,
+  .dashboard h2 {
+    font-size: 24px;
+  }
+
+  .filter-section {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .filter-section input,
+  .filter-section select {
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .employee-table {
+    padding: 12px;
+  }
+
+  .employee-form {
+    padding: 25px 20px;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 400px) {
+  .brand-name {
+    font-size: 19px;
+  }
+
+  .nav-links {
+    gap: 5px;
+  }
+
+  .nav-link,
+  .add-nav-btn {
+    font-size: 13px;
+    padding: 9px 10px;
+  }
+}
+
+/* =================================
+   COLORFUL PROFESSIONAL THEME
+================================= */
+
+/* Page Background */
+body,
+.app-container {
+  background: linear-gradient(135deg, #eef2ff, #fdf2f8, #ecfeff);
+}
+
+/* Navbar */
+.main-navbar {
+  background: linear-gradient(110deg, #4338ca, #6d28d9, #9333ea);
+  box-shadow: 0 5px 22px rgba(109, 40, 217, 0.25);
+}
+
+.brand-name {
+  color: #ffffff;
+}
+
+.nav-link {
+  color: #ede9fe;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.add-nav-btn {
+  background: linear-gradient(135deg, #f97316, #ec4899);
+  box-shadow: 0 4px 14px rgba(236, 72, 153, 0.3);
+}
+
+.add-nav-btn:hover {
+  background: linear-gradient(135deg, #ea580c, #db2777);
+}
+
+/* Page Heading */
+.page-heading h2,
+.dashboard h2 {
+  color: #4338ca;
+}
+
+.page-heading p {
+  color: #64748b;
+}
+
+/* Search Filter */
+.filter-section {
+  background: linear-gradient(120deg, #ffffff, #f5f3ff);
+  border: 1px solid #ddd6fe;
+  box-shadow: 0 7px 22px rgba(99, 102, 241, 0.08);
+}
+
+.filter-section input:focus,
+.filter-section select:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.13);
+}
+
+/* Employee Table */
+.employee-table {
+  background: #ffffff;
+  border: 1px solid #e0e7ff;
+  box-shadow: 0 7px 22px rgba(99, 102, 241, 0.08);
+}
+
+.employee-table th {
+  background: linear-gradient(100deg, #ede9fe, #dbeafe);
+  color: #4338ca;
+}
+
+.employee-table tbody tr:hover td {
+  background: #f5f3ff;
+}
+
+/* Status */
+.active-badge {
+  background: #d1fae5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.inactive-badge {
+  background: #ffe4e6;
+  color: #be123c;
+  border: 1px solid #fecdd3;
+}
+
+/* Action Buttons */
+.edit-btn {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.edit-btn:hover {
+  background: #bfdbfe;
+}
+
+.action-buttons .btn-danger {
+  background: #ffe4e6;
+  color: #e11d48;
+}
+
+.action-buttons .btn-danger:hover {
+  background: #fecdd3;
+}
+
+/* Add / Update Form */
+.employee-form {
+  background: linear-gradient(145deg, #ffffff, #f5f3ff);
+  border: 1px solid #ddd6fe;
+  box-shadow: 0 10px 30px rgba(109, 40, 217, 0.10);
+}
+
+.employee-form h2 {
+  color: #6d28d9;
+}
+
+.employee-form input:focus,
+.employee-form select:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.12);
+}
+
+.submit-btn {
+  background: linear-gradient(110deg, #4f46e5, #9333ea);
+  box-shadow: 0 5px 14px rgba(109, 40, 217, 0.22);
+}
+
+.submit-btn:hover {
+  background: linear-gradient(110deg, #4338ca, #7e22ce);
+}
+
+/* Dashboard Cards */
+.card-box {
+  border: none;
+  border-top: 5px solid #6366f1;
+  background: linear-gradient(145deg, #ffffff, #eef2ff);
+  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.10);
+}
+
+.card-box h5 {
+  color: #64748b;
+}
+
+.card-box h2 {
+  color: #4338ca;
+}
+
+.card-box.active {
+  border-top-color: #10b981;
+  background: linear-gradient(145deg, #ffffff, #ecfdf5);
+}
+
+.card-box.active h2 {
+  color: #059669;
+}
+
+.card-box.inactive {
+  border-top-color: #f43f5e;
+  background: linear-gradient(145deg, #ffffff, #fff1f2);
+}
+
+.card-box.inactive h2 {
+  color: #e11d48;
+}
+
+.card-box.department {
+  border-top-color: #a855f7;
+  background: linear-gradient(145deg, #ffffff, #faf5ff);
+}
+
+.card-box.department h2 {
+  color: #9333ea;
+}
+
+/* Hover Effects */
+.card-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(99, 102, 241, 0.16);
+}
+
+/* Add Employee Form Improvements */
+
+.employee-form {
+  border-top: 5px solid #8b5cf6;
+}
+
+.employee-form input {
+  transition: all 0.25s ease;
+}
+
+.employee-form input:hover {
+  border-color: #c4b5fd;
+}
+
+.employee-form input:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.12);
+}
+
+.employee-form .text-danger {
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.employee-form .submit-btn {
+  background: linear-gradient(110deg, #4f46e5, #9333ea);
+  border: none;
+  border-radius: 9px;
+  padding: 13px;
+  color: white;
+  font-weight: 700;
+  transition: 0.25s;
+}
+
+.employee-form .submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(109, 40, 217, 0.25);
+}
+
+.employee-form .submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
