@@ -1,33 +1,27 @@
 # Employee Management System
 
-A responsive web application built using **React.js, Axios, and JSON Server** to manage employee records efficiently.
-
-This project demonstrates frontend development skills, REST API integration, and CRUD operations using React.js.
-
-## Overview
-
-The Employee Management System provides a user-friendly interface to manage employee information and monitor employee records through an interactive dashboard.
+A responsive Employee Management System built using **React.js, Axios, and JSON Server**. This application allows users to manage employee records through CRUD operations.
 
 ## Features
 
-- **Add Employees:** Add new employee records.
-- **View Employees:** Display employee information.
-- **Update Employees:** Edit existing employee details.
-- **Delete Employees:** Remove employee records.
-- **Search Employees:** Find employees by name.
-- **Dashboard:** View employee statistics.
-- **Responsive UI:** Easy-to-use interface.
+- View all employees
+- Add new employees
+- Update employee details
+- Delete employee records
+- Search employees by name
+- Dashboard with employee statistics
+- Responsive user interface
 
 ## Technology Stack
 
-| Category | Technologies |
+| Technology | Purpose |
 |---|---|
-| Frontend | React.js, JavaScript |
-| Styling | CSS3, Bootstrap |
-| API Integration | Axios, REST API |
-| Backend / Mock API | JSON Server |
-| Development Tools | VS Code, NPM |
-| Version Control | Git, GitHub |
+| React.js | Frontend |
+| JavaScript | Application logic |
+| Axios | API requests |
+| JSON Server | REST API |
+| Bootstrap | UI styling |
+| CSS | Custom styling |
 
 ## Project Setup
 
@@ -57,39 +51,31 @@ npx json-server api/emp.json --port 3000
 
 ### 5. Start React Application
 
-Open another terminal in the project folder and run:
+Open another terminal and run:
 
 ```bash
 npm run dev
 ```
 
-## API Configuration
-
-**API Endpoint:**
+## API Endpoint
 
 ```text
 http://localhost:3000/employees
 ```
 
-The application uses Axios to communicate with the JSON Server API.
-
 ## CRUD Operations
 
-| HTTP Method | Operation |
-|---|---|
-| GET | Fetch employee records |
-| POST | Add a new employee |
-| PUT | Update employee details |
-| DELETE | Delete employee records |
+| Method | Operation | Endpoint |
+|---|---|---|
+| GET | Fetch employees | `/employees` |
+| POST | Add employee | `/employees` |
+| PUT | Update employee | `/employees/:id` |
+| DELETE | Delete employee | `/employees/:id` |
 
 ## Developer
 
 **Amarnath Upadhyay**
 
-- **GitHub:** [Amarnath Upadhyay](https://github.com/amarnathupadhyay175-oss)
-- **LinkedIn:** [Amarnath Upadhyay](https://linkedin.com/in/amarnath-upadhyay-381675347)
-- **Email:** [amarnathupadhyay175@gmail.com](mailto:amarnathupadhyay175@gmail.com)
-
----
-
-*Built to strengthen practical skills in React.js development and API integration.*
+- GitHub: [amarnathupadhyay175-oss](https://github.com/amarnathupadhyay175-oss)
+- LinkedIn: [Amarnath Upadhyay](https://linkedin.com/in/amarnath-upadhyay-381675347)
+- Email: [amarnathupadhyay175@gmail.com](mailto:amarnathupadhyay175@gmail.com)
