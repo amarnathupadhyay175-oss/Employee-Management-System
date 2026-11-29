@@ -1,12 +1,12 @@
 # Employee Management System
 
-A responsive web application built with **React.js, Axios, and JSON Server** to manage employee records efficiently.
+A responsive web application built using **React.js, Axios, and JSON Server** to manage employee records efficiently.
 
-This project demonstrates frontend development skills, REST API integration, and CRUD operations using React.
+This project demonstrates frontend development skills, REST API integration, and CRUD operations using React.js.
 
 ## Overview
 
-The Employee Management System provides a simple interface to manage employee information and monitor employee records through a dashboard.
+The Employee Management System provides a user-friendly interface to manage employee information and monitor employee records through an interactive dashboard.
 
 ## Features
 
@@ -16,15 +16,15 @@ The Employee Management System provides a simple interface to manage employee in
 - **Delete Employees:** Remove employee records.
 - **Search Employees:** Find employees by name.
 - **Dashboard:** View employee statistics.
-- **Responsive UI:** User-friendly interface.
+- **Responsive UI:** Easy-to-use interface.
 
 ## Technology Stack
 
 | Category | Technologies |
 |---|---|
 | Frontend | React.js, JavaScript |
-| Styling | CSS, Bootstrap |
-| API Integration | Axios |
+| Styling | CSS3, Bootstrap |
+| API Integration | Axios, REST API |
 | Backend / Mock API | JSON Server |
 | Development Tools | VS Code, NPM |
 | Version Control | Git, GitHub |
@@ -65,7 +65,7 @@ npm run dev
 
 ## API Configuration
 
-**Base URL:**
+**API Endpoint:**
 
 ```text
 http://localhost:3000/employees
@@ -86,10 +86,10 @@ The application uses Axios to communicate with the JSON Server API.
 
 **Amarnath Upadhyay**
 
-- GitHub: [amarnathupadhyay175-oss](https://github.com/amarnathupadhyay175-oss)
-- LinkedIn: [Amarnath Upadhyay](https://linkedin.com/in/amarnath-upadhyay-381675347)
-- Email: amarnathupadhyay175@gmail.com
+- **GitHub:** [Amarnath Upadhyay](https://github.com/amarnathupadhyay175-oss)
+- **LinkedIn:** [Amarnath Upadhyay](https://linkedin.com/in/amarnath-upadhyay-381675347)
+- **Email:** [amarnathupadhyay175@gmail.com](mailto:amarnathupadhyay175@gmail.com)
 
 ---
 
-*Built as a learning project to strengthen React.js and API integration skills.*
+*Built to strengthen practical skills in React.js development and API integration.*
